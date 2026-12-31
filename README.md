@@ -1,10 +1,10 @@
-# Biomedical Vital Signs Analysis
+Biomedical Vital Signs Analysis
 
-## Project Overview
+Project Overview
 
 A spreadsheet-based biomedical engineering project analysing 100 synthetic patient records to demonstrate statistical analysis, data quality validation, physiological measurement screening and dashboard visualisation.
 
-## Tools and Techniques
+Tools and Techniques
 
 - Google Sheets
 - Microsoft Excel (.xlsx) export
@@ -14,7 +14,7 @@ A spreadsheet-based biomedical engineering project analysing 100 synthetic patie
 - Data quality validation
 - Dashboard development and data visualisation
 
-## Dataset
+Dataset
 
 The dataset contains 100 synthetic patient records with the following variables:
 
@@ -28,7 +28,7 @@ The dataset contains 100 synthetic patient records with the following variables:
 - Body temperature
 - Respiratory rate
 
-## Data Quality Assessment
+Data Quality Assessment
 
 | Quality Check | Result |
 |---|---:|
@@ -38,7 +38,7 @@ The dataset contains 100 synthetic patient records with the following variables:
 | Missing data values | 0 |
 | Data completeness | 100% |
 
-## Statistical Analysis
+Statistical Analysis
 
 | Measurement | Mean | Minimum | Maximum | Standard Deviation |
 |---|---:|---:|---:|---:|
@@ -49,7 +49,7 @@ The dataset contains 100 synthetic patient records with the following variables:
 | Temperature (°C) | 37.20 | 35.80 | 38.50 | 0.77 |
 | Respiratory Rate (breaths/min) | 17.18 | 10 | 25 | 4.89 |
 
-## Vital Sign Threshold Analysis
+Vital Sign Threshold Analysis
 
 | Screening Condition | Patient Count | Percentage |
 |---|---:|---:|
@@ -62,13 +62,13 @@ The dataset contains 100 synthetic patient records with the following variables:
 
 Multiple-condition analysis identified 10 synthetic patient records with both elevated heart rate and low oxygen saturation.
 
-## Dashboard
+Dashboard
 
 ![Biomedical Vital Signs Dashboard](dashboard.png)
 
 The dashboard presents six key indicators and a visual comparison of vital sign screening results.
 
-## Engineering Skills Demonstrated
+Engineering Skills Demonstrated
 
 - Biomedical data analysis
 - Quantitative problem-solving
@@ -78,18 +78,18 @@ The dashboard presents six key indicators and a visual comparison of vital sign 
 - Technical documentation
 - Dashboard design
 
-## Project Files
+Project Files
 
 - [Biomedical Vital Signs Analysis Workbook](Biomedical_Vital_Signs_Analysis.xlsx)
 - [Dashboard Visualisation](dashboard.png)
 
-## Limitations
+Limitations
 
 The dataset is artificially generated and does not represent real patients. Independently generated measurements may not reflect realistic physiological relationships. Screening thresholds are illustrative and are not intended for clinical diagnosis.
 
 The workbook was developed and tested in Google Sheets and exported to Excel format. Native Microsoft Excel recalculation has not been independently verified.
 
-## Author
+Author
 
 Second-year Biomedical Engineering student
 
